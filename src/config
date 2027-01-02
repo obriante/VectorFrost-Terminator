@@ -1,0 +1,43 @@
+# SPDX-FileCopyrightText: 2026 VectorFrost contributors
+# SPDX-License-Identifier: GPL-3.0-or-later
+[global_config]
+  handle_size = 4
+  inactive_color_offset = 0.94
+  inactive_bg_color_offset = 0.93
+  always_split_with_profile = True
+[keybindings]
+[profiles]
+  [[default]]
+    background_color = "#101720"
+    background_darkness = 1.0
+    foreground_color = "#dce7f1"
+    palette = "#263342:#ff818c:#89dbaa:#f5ca7a:#83baff:#c4a4ff:#64d9d4:#dce7f1:#899bae:#ffabb0:#a9efc3:#ffdf9a:#accfff:#d9bfff:#99f5ec:#ffffff"
+    use_system_font = False
+    font = Adwaita Mono 11
+    cell_height = 1.05
+    background_type = solid
+    scrollbar_position = hidden
+    cursor_color_default = False
+    cursor_fg_color = "#101720"
+    cursor_bg_color = "#66dad4"
+    cursor_shape = block
+    cursor_blink = False
+    title_use_system_font = False
+    title_font = Adwaita Mono Bold 9
+    title_transmit_fg_color = "#0d2430"
+    title_transmit_bg_color = "#66dad4"
+    title_inactive_fg_color = "#c5d6e5"
+    title_inactive_bg_color = "#203548"
+    title_receive_fg_color = "#201e1a"
+    title_receive_bg_color = "#ffca77"
+[layouts]
+  [[default]]
+    [[[child0]]]
+      type = Window
+      parent = ""
+    [[[terminal1]]]
+      type = Terminal
+      parent = child0
+      profile = default
+      command = /bin/zsh -i
+[plugins]
